@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shivam Kumar | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="tech-bg" aria-hidden="true">
+    <div class="grid-layer"></div>
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+  </div>
+
+  <div class="intro-screen" id="intro-screen" aria-hidden="true">
+    <div class="intro-loader" id="intro-loader">
+      <div class="loader-core"></div>
+      <p>Booting Shivam Portfolio Experience...</p>
+      <div class="loader-tech">
+        <span>&lt;/&gt; Building UI Components</span>
+        <span>Deploying Developer Identity</span>
+        <span>Initializing AI Assistant</span>
+      </div>
+    </div>
+    <div class="intro-greet" id="intro-greet">
+      <div class="greet-avatar">
+        <div class="greet-face"></div>
+      </div>
+      <p>Hey, welcome! I am Shivam Kumar.</p>
+    </div>
+  </div>
+
+  <div class="cursor-orb" id="cursor-orb" aria-hidden="true"></div>
+
+  <header class="header">
+    <nav class="nav container">
+      <a href="#" class="logo">Shivam Kumar</a>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle night mode">
+        <span class="moon-icon"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero container reveal">
+      <div class="hero-layout">
+        <div class="hero-text">
+          <p class="hero-tag">Hello, I am</p>
+          <h1>Shivam Kumar</h1>
+          <p class="hero-subtitle">
+            <span id="typing-text"></span><span class="typing-cursor">|</span>
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn">Contact Me</a>
+            <a href="https://github.com/Shivamkr43" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+            <a href="resume.pdf" class="btn btn-resume" download>Download Resume</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="profile-card">
+            <img
+              src="profile.jpg"
+              alt="Shivam Kumar profile photo"
+              class="profile-photo"
+              id="profile-photo"
+            >
+          </div>
+          <div class="ai-avatar-separate" id="ai-avatar" aria-label="AI avatar">
+            <div class="ai-head">
+              <div class="ai-eyes">
+                <span class="ai-eye"><span class="ai-pupil"></span></span>
+                <span class="ai-eye"><span class="ai-pupil"></span></span>
+              </div>
+              <span class="ai-mouth"></span>
+            </div>
+            <div class="ai-glow"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container reveal" id="about">
+      <h2>About Me</h2>
+      <p>
+        I am Shivam Kumar, currently pursuing my BCA degree from Rayat Bahra University,
+        Mohali, Punjab. I am passionate about learning technology, building practical projects,
+        and improving my skills in web development.
+      </p>
+    </section>
+
+    <section class="section container reveal" id="education">
+      <h2>Education</h2>
+      <div class="card">
+        <h3>Bachelor of Computer Applications (BCA)</h3>
+        <p>Rayat Bahra University, Mohali, Punjab</p>
+        <p>Currently Pursuing</p>
+      </div>
+    </section>
+
+    <section class="section container reveal" id="skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>C Programming</span>
+        <span>Problem Solving</span>
+        <span>Teamwork</span>
+      </div>
+    </section>
+
+    <section class="section container reveal" id="projects">
+      <h2>Projects</h2>
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>A personal portfolio website to showcase my profile, education, and skills.</p>
+      </div>
+    </section>
+
+    <section class="section container reveal" id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <p><strong>Name:</strong> Shivam Kumar</p>
+        <p><strong>Location:</strong> Mohali, Punjab, India</p>
+        <p><strong>Email:</strong> <a href="mailto:Skumar43@gmail.com">shivamkr8360@gmail.com</a></p>
+        <p><strong>Phone:</strong> <a href="tel:+916532789457">+91 8360122155</a></p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/Shivamkr43" target="_blank" rel="noopener noreferrer">github.com/Shivamkr43</a></p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/shivam-kumar-10b2a83aa/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/shivam-kumar-b288b5381/</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Shivam Kumar. All rights reserved.</p>
+  </footer>
+
+  <button class="assistant-fab" id="assistant-fab" aria-label="Open AI assistant">AI</button>
+  <div class="assistant-panel" id="assistant-panel" aria-hidden="true">
+    <div class="assistant-head">
+      <h3>Shivam AI Assistant</h3>
+      <button id="assistant-close" aria-label="Close assistant">x</button>
+    </div>
+    <div class="assistant-body" id="assistant-body">
+      <p class="bot-msg">Hi! Ask me about Shivam's skills, projects, email, GitHub, or LinkedIn.</p>
+    </div>
+    <form class="assistant-input-wrap" id="assistant-form">
+      <input type="text" id="assistant-input" placeholder="Ask something..." autocomplete="off">
+      <button type="submit">Send</button>
+    </form>
+    <div class="assistant-links">
+      <a href="mailto:Skumar43@gmail.com">Email</a>
+      <a href="https://github.com/Shivamkr43" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/shivam-kumar" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
